@@ -1,15 +1,17 @@
 Part no.,Item,Qty,Material / spec,Notes
-ARM-001,Base plate,1,3 mm 5052 aluminium,
-ARM-002,Turntable plate,1,3 mm 5052 aluminium,
-ARM-003,Shoulder bracket,2,3 mm 5052 aluminium (bent),Most loaded part: stress study
-ARM-004,Upper arm link,2,3 mm 5052 aluminium,L1 = 140 mm between joint axes
-ARM-005,Forearm link,2,3 mm 5052 aluminium,Part of L2 = 140 mm (elbow axis to tool point)
-ARM-006,End plate,1,3 mm 5052 aluminium,Bolt holes for a gripper
+ARM-001,Base plate 180 x 180,1,3 mm 5052 aluminium,Clamps to the desk (R6)
+ARM-002,Turntable plate 110 dia,1,3 mm 5052 aluminium,
+ARM-003,Shoulder bracket (L),2,3 mm 5052 aluminium (bent),Most loaded part: stress study
+ARM-004,Upper arm plate,2,3 mm 5052 aluminium,L1 = 140 mm between joint axes
+ARM-005,Forearm plate,2,3 mm 5052 aluminium,Part of L2 = 140 mm (elbow axis to tool point)
+ARM-006,End plate 50 x 50,1,3 mm 5052 aluminium,4x M3 holes on a 30 mm square for a gripper
+ARM-007,Base top plate (servo mount),1,3 mm 5052 aluminium,Holds the base servo
 SRV-001,Base servo,1,DSSERVO DS3218MG (270 deg),
 SRV-002,Shoulder servo,1,DSSERVO DS3235 (270 deg),Stronger servo for the 200 g payload
 SRV-003,Elbow servo,1,DSSERVO DS3218MG (270 deg),
-BRG-001,Turntable bearing,1,,
-BRG-002,Joint bearings,4,,
+BRG-001,Turntable ring bearing,1,100 OD x 70 ID x 9,
+BRG-002,Flanged joint bearing,2,3 mm bore,+Y side of the shoulder and elbow
 FST-001,M3 socket head screws,,,
 FST-002,M3 nuts,,,
-FST-003,M3 standoffs,,,
+FST-003,M3 hex standoffs,8,"40 mm (4), 54 mm (2), 47 mm (2)",Base legs and link spacers
+FST-004,M3 shoulder bolt (joint pin),2,Steel,Shoulder and elbow

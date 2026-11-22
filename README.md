@@ -4,7 +4,7 @@
 
 A 3-joint desktop robotic arm designed in Autodesk Fusion as if it were going to be manufactured: 3 mm aluminium plate, off-the-shelf bearings, M3 fasteners and DS3218MG servos. It is checked against written requirements with Fusion stress and motion studies, and with Python kinematics, workspace and servo-torque analysis.
 
-**Status:** Week 1 of 4: spec frozen; concept sketch next.
+**Status:** Week 2 of 4: modelling the parts in Fusion.
 
 ## Spec at a glance
 
@@ -50,13 +50,13 @@ First-time setup on Windows is covered in [SETUP.md](SETUP.md).
 | 3 | 30 Nov–6 Dec | Joints and limits, motion study, physical properties, stress study, drawings, flat patterns |
 | 4 | 7–13 Dec | Kinematics, workspace and torque plots, verification results, GIF, design note. Tag v1.0 |
 
-### This week
+### Week 1
 
 - [x] Tools installed and first push to GitHub ([SETUP.md](SETUP.md))
 - [x] `python/arm_2link_pose.py` runs
 - [x] Fill in and freeze [docs/design-spec.md](docs/design-spec.md)
 - [x] First draft of [docs/verification-plan.md](docs/verification-plan.md)
-- [ ] Concept sketch saved as `media/concept-sketch.jpg`
+- [x] Concept layout drawing: [media/concept-sketch.png](media/concept-sketch.png) ([PDF for printing](media/concept-sketch.pdf))
 - [x] Servos chosen: DS3235 at the shoulder, DS3218MG at the base and elbow ([docs/servo-selection.md](docs/servo-selection.md))
 
 ### Done when (v1.0)
