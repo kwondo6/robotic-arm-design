@@ -23,8 +23,8 @@ Every custom part of the arm with its exact dimensions, the bought parts it is d
 ## How to use the files in Fusion
 
 1. **Open the assembly.** Upload `cad/step/robotic-arm-assembly.step` to a Fusion project with the Data Panel's Upload button, then open it. It comes in as four sub-assemblies that match the moving groups: *Base (fixed)*, *Turntable (base joint)*, *Upper arm (shoulder joint)* and *Forearm (elbow joint)*. Every component is named with its part number, for example `ARM-003A Shoulder bracket A (servo side)`.
-2. **Ground the base** sub-assembly, then add three revolute joints: turntable about Z through the origin; upper arm about the shoulder axis (Y direction, 102 mm up); forearm about the elbow axis (Y direction, 140 mm above the shoulder in the reference pose).
-3. **Set joint limits** from the table in [Checks](#checks-done-in-the-cad-model), then run the motion study and interference check (R5).
+2. **Add the joints with the script.** In Fusion go to Utilities > Add-Ins > Scripts and Add-Ins, click **+** > *Script or add-in from device*, pick the `cad/fusion/ArmJoints` folder, then select ArmJoints and click Run. It locks each group's parts together (rigid groups), grounds the base, adds revolute joints at the base, shoulder and elbow, and sets the joint limits from [Checks](#checks-done-in-the-cad-model). A STEP file can't carry joints, so this is needed after every fresh import.
+3. **Or add them by hand:** Assemble > Rigid Group with *Include Children* on each of the four groups; ground *Base (fixed)*; then Assemble > As-built Joint, type Revolute, between turntable and base (circle edge of the turntable), upper arm and turntable (edge of the shoulder screw head), forearm and upper arm (edge of the elbow screw head). Save it as a Fusion design afterwards.
 4. **Assign materials** (Physical Material): 5052-H32 aluminium for the `ARM` plates, PTFE for ARM-008, brass for the sleeves, steel for the fasteners and bearings. The servo blocks are simplified solids: override their mass to 60 g each.
 5. **Stress study (R4):** use `cad/step/parts/` for single parts. ARM-003A/B and ARM-004A/B are the most loaded.
 

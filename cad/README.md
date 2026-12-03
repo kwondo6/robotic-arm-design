@@ -16,6 +16,7 @@ The detailed CAD is a parametric Python model (CadQuery). Fusion is used on top 
 | `python/export.py` | Writes the STEP files and the DXFs |
 | `python/drawings.py` | Writes `drawings/robotic-arm-drawings.pdf` (uses `hlr.py`) |
 | `python/docgen.py` | Writes `docs/part-dimensions.md` |
+| `fusion/ArmJoints/` | Fusion script: after importing the STEP, adds rigid groups, grounds the base, and adds the base, shoulder and elbow joints with limits |
 
 Drawing PDFs are in `../drawings/`, DXF flat patterns in `../dxf/`.
 

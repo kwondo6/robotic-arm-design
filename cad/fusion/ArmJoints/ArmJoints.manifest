@@ -1,0 +1,13 @@
+{
+	"autodeskProduct":	"Fusion",
+	"type":	"script",
+	"id":	"",
+	"author":	"Daniel Kwon (written with Claude)",
+	"description":	{
+		"":	"Adds rigid groups, ground, base/shoulder/elbow revolute joints and joint limits to the imported robotic arm STEP."
+	},
+	"version":	"1.0",
+	"runOnStartup":	false,
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
