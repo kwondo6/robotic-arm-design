@@ -1,17 +1,31 @@
 Part no.,Item,Qty,Material / spec,Notes
-ARM-001,Base plate 180 x 180,1,3 mm 5052 aluminium,Clamps to the desk (R6)
-ARM-002,Turntable plate 110 dia,1,3 mm 5052 aluminium,
-ARM-003,Shoulder bracket (L),2,3 mm 5052 aluminium (bent),Most loaded part: stress study
-ARM-004,Upper arm plate,2,3 mm 5052 aluminium,L1 = 140 mm between joint axes
-ARM-005,Forearm plate,2,3 mm 5052 aluminium,Part of L2 = 140 mm (elbow axis to tool point)
-ARM-006,End plate 50 x 50,1,3 mm 5052 aluminium,4x M3 holes on a 30 mm square for a gripper
-ARM-007,Base top plate (servo mount),1,3 mm 5052 aluminium,Holds the base servo
+ARM-001,Base plate 180 x 180,1,3 mm 5052-H32 aluminium,4 corner holes to fix or clamp to the desk (R6); leg holes countersunk underneath
+ARM-002,Turntable 110 dia,1,3 mm 5052-H32 aluminium,Bolts to the base servo horn; bracket screws countersunk underneath
+ARM-003A,Shoulder bracket A (servo side),1,3 mm 5052-H32 aluminium (bent 90 deg),Holds the DS3235; stress study
+ARM-003B,Shoulder bracket B (bearing side),1,3 mm 5052-H32 aluminium (bent 90 deg),F604 bearing seat; stress study
+ARM-004A,Upper arm A (servo side),1,3 mm 5052-H32 aluminium,Holds the elbow servo; L1 = 140 mm between joint axes
+ARM-004B,Upper arm B (bearing side),1,3 mm 5052-H32 aluminium,F604 bearing seat at the elbow
+ARM-005A,Forearm A (servo side),1,3 mm 5052-H32 aluminium (bent 90 deg),Screws to the elbow horn
+ARM-005B,Forearm B (bearing side),1,3 mm 5052-H32 aluminium (bent 90 deg),L2 = 140 mm elbow axis to tool point
+ARM-006,End plate 50 x 50,1,3 mm 5052-H32 aluminium,4x M3 on a 30 mm square for a gripper
+ARM-007,Base top plate 120 x 120,1,3 mm 5052-H32 aluminium,Base servo hangs underneath
+ARM-008,PTFE slide ring 110 OD x 96 ID,1,2 mm PTFE sheet,Floats under the turntable (0.2 mm gap)
+ARM-009,Shoulder sleeve 6 OD x 4.1 ID x 3.2,1,Brass or aluminium tube,Touches only the bearing inner ring
+ARM-010,Elbow sleeve 6 OD x 4.1 ID x 1.3,1,Brass or aluminium tube,Touches only the bearing inner ring
 SRV-001,Base servo,1,DSSERVO DS3218MG (270 deg),
 SRV-002,Shoulder servo,1,DSSERVO DS3235 (270 deg),Stronger servo for the 200 g payload
 SRV-003,Elbow servo,1,DSSERVO DS3218MG (270 deg),
-BRG-001,Turntable ring bearing,1,100 OD x 70 ID x 9,
-BRG-002,Flanged joint bearing,2,3 mm bore,+Y side of the shoulder and elbow
-FST-001,M3 socket head screws,,,
-FST-002,M3 nuts,,,
-FST-003,M3 hex standoffs,8,"40 mm (4), 54 mm (2), 47 mm (2)",Base legs and link spacers
-FST-004,M3 shoulder bolt (joint pin),2,Steel,Shoulder and elbow
+SRV-004,25T aluminium disc horn,3,Comes with each servo,4x M3 tapped holes on a 14 mm circle
+BRG-001,Flanged ball bearing F604ZZ,2,4 x 12 x 4; flange 13.5 x 1.0,+Y side of the shoulder and elbow
+FST-001,M3 shoulder screw 4 mm shoulder x 10,1,Steel,Shoulder joint pin
+FST-002,M3 shoulder screw 4 mm shoulder x 8,1,Steel,Elbow joint pin
+FST-003,M3 hex nut ISO 4032,6,Steel,Joint screws (with threadlocker) and PTFE ring locators
+FST-004,M3 nyloc nut ISO 10511,8,Steel,Bracket flanges and end plate
+FST-005,M3 x 6 button head ISO 7380,36,Steel,Plates to standoffs and servo horns
+FST-006,M3 x 8 countersunk ISO 10642,8,Steel,Base plate to legs; top plate to base-servo standoffs
+FST-007,M3 x 12 countersunk ISO 10642,8,Steel,Turntable to brackets; end plate to forearm flanges
+FST-008,M3 x 8 socket head ISO 4762,12,Steel,Servo tabs to standoffs
+FST-009,M3 washer DIN 125 (0.5 thick),4,Steel,Under the base servo tabs
+FST-010,M3 x 45 hex standoff F-F (5.5 AF),6,Aluminium,Base legs (4) and upper arm spacers (2)
+FST-011,M3 x 35 hex standoff F-F (5.5 AF),2,Aluminium,Forearm spacers
+FST-012,M3 x 10 hex standoff F-F (5.5 AF),12,Aluminium,Servo mounts (4 per servo)

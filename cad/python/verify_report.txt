@@ -1,0 +1,33 @@
+Model: 109 solids
+
+1. Interferences in the reference pose: 0
+
+2a. Shoulder (rotation about +Y from upper arm vertical, + = leaning forward): clash-free -120 to 115 deg (235 deg)
+2b. Elbow (rotation about +Y from forearm horizontal, + = folding down): clash-free -180 to 70 deg (250 deg)
+    (servo travel is 270 deg; R5 needs >= 120 deg at shoulder and elbow, >= 180 deg at the base)
+
+3. R1 reach: tool point (250, 0) -> shoulder -6.8 deg, elbow -30.7 deg (not straight); lowest point of the arm z = -19.8 mm; clash with base 0.00 mm^3
+
+3. R1 reach: tool point (250, 25) -> shoulder 3.8 deg, elbow -41.8 deg (not straight); lowest point of the arm z = 5.3 mm; clash with base 0.00 mm^3
+
+4. Masses (g) of the custom parts
+   ARM-001   Base plate                             259.8
+   ARM-007   Base top plate                         112.0
+   ARM-008   PTFE slide ring                         10.0
+   ARM-002   Turntable                               75.3
+   ARM-003A  Shoulder bracket A (servo side)         24.1
+   ARM-003B  Shoulder bracket B (bearing side)       26.3
+   ARM-004A  Upper arm A (servo side)                34.2
+   ARM-004B  Upper arm B (bearing side)              36.9
+   ARM-009   Shoulder sleeve                          0.4
+   ARM-005A  Forearm A (servo side)                  31.3
+   ARM-005B  Forearm B (bearing side)                31.8
+   ARM-010   Elbow sleeve                             0.2
+   ARM-006   End plate                               19.4
+   group totals: {'base': 465.6, 'turn': 205.0, 'upper': 158.7, 'fore': 99.0}   whole arm: 928.2
+
+5. Worst-case static torque (arm straight out, 200 g at the tool point)
+   shoulder 0.908 N.m = 9.26 kg.cm; DS3235 stall 29.0 kg.cm -> margin 3.13x (R3 needs >= 3)
+   elbow    0.351 N.m = 3.58 kg.cm; DS3218MG stall 18.0 kg.cm -> margin 5.03x
+
+6. R6 stability, arm straight out with 200 g: total 1128 g, centre of mass x = 81.5 mm (base plate edge at 90 mm) -> inside the footprint

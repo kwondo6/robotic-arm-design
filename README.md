@@ -2,9 +2,13 @@
 
 <!-- Week 4: put the motion GIF and a render here, then a one-paragraph summary. -->
 
-A 3-joint desktop robotic arm designed in Autodesk Fusion as if it were going to be manufactured: 3 mm aluminium plate, off-the-shelf bearings, M3 fasteners and DS3218MG servos. It is checked against written requirements with Fusion stress and motion studies, and with Python kinematics, workspace and servo-torque analysis.
+A 3-joint desktop robotic arm designed as if it were going to be manufactured: 3 mm aluminium plate, off-the-shelf bearings, M3 fasteners and DSSERVO servos. The CAD is a parametric Python model (CadQuery) that exports STEP files, DXF flat patterns and a drawing set; Autodesk Fusion is used for the joints, motion study and stress study. It is checked against written requirements with those studies and with Python kinematics, workspace and servo-torque analysis.
 
-**Status:** Week 2 of 4: modelling the parts in Fusion.
+![Isometric view of the CAD assembly](media/cad-iso.png)
+
+*AI-assisted CAD: the detailed parts, assembly, flat patterns and drawings were generated with Claude from the requirements and decisions in this repo. See [docs/part-dimensions.md](docs/part-dimensions.md).*
+
+**Status:** Week 3 of 4: detailed CAD done; next, joints, motion study and stress study in Fusion.
 
 ## Spec at a glance
 
@@ -15,6 +19,7 @@ A 3-joint desktop robotic arm designed in Autodesk Fusion as if it were going to
 | Payload | 200 g |
 | Actuators | DSSERVO DS3235 at the shoulder, DS3218MG at the base and elbow |
 | Construction | 3 mm 5052 aluminium, laser-cut or bent; off-the-shelf bearings; M3 fasteners; no 3D-printed parts |
+| Mass | About 0.93 kg (from the CAD) |
 
 The full numbered requirements are in [docs/design-spec.md](docs/design-spec.md). The checks are in [docs/verification-plan.md](docs/verification-plan.md).
 
@@ -22,10 +27,10 @@ The full numbered requirements are in [docs/design-spec.md](docs/design-spec.md)
 
 | Folder | What goes in it |
 | --- | --- |
-| `docs/` | Design spec, verification plan, servo selection, and the design note in Week 4 |
+| `docs/` | Design spec, verification plan, servo selection, part dimensions, and the design note in Week 4 |
 | `python/` | Kinematics, workspace and torque scripts |
-| `cad/` | Fusion exports (`.f3d` archive and `.step`), plus the CAD conventions |
-| `drawings/` | Drawing PDFs: one assembly drawing with a BOM and two part drawings |
+| `cad/` | STEP assembly and parts, the Python model that generates them, and the CAD conventions |
+| `drawings/` | Drawing set PDF: general arrangement, joint sections, one sheet per plate part |
 | `dxf/` | Flat patterns for every plate part |
 | `bom/` | Parts list with the part numbers used to name Fusion components (`bom.csv`) |
 | `media/` | Renders, plots, GIFs and the concept sketch |
@@ -59,10 +64,19 @@ First-time setup on Windows is covered in [SETUP.md](SETUP.md).
 - [x] Concept layout drawing: [media/concept-sketch.png](media/concept-sketch.png) ([PDF for printing](media/concept-sketch.pdf))
 - [x] Servos chosen: DS3235 at the shoulder, DS3218MG at the base and elbow ([docs/servo-selection.md](docs/servo-selection.md))
 
+### Weeks 2–3
+
+- [x] Every part modelled with real hole patterns, and the assembly ([cad/](cad/), AI-assisted)
+- [x] Interference check, joint-range sweep, torque margins and tipping check from the CAD ([cad/python/verify_report.txt](cad/python/verify_report.txt))
+- [x] DXF flat patterns ([dxf/](dxf/)) and drawing set ([drawings/robotic-arm-drawings.pdf](drawings/robotic-arm-drawings.pdf))
+- [ ] Assembly in Fusion with revolute joints and limits; motion study
+- [ ] Physical materials assigned; mass and centre of mass checked in Fusion
+- [ ] Stress study of the shoulder brackets and upper arm (R4)
+
 ### Done when (v1.0)
 
 - [ ] README with renders and a GIF
-- [ ] Drawings PDF and DXF files
+- [x] Drawings PDF and DXF files
 - [ ] Python scripts that run with one command
 - [ ] Completed verification table
 - [ ] 2-page design note
@@ -71,5 +85,6 @@ First-time setup on Windows is covered in [SETUP.md](SETUP.md).
 
 One line at the end of each week: what got done, and the top three tasks for next week.
 
+- **2026-12-03:** Detailed CAD done (AI-assisted): 13 custom parts, servos, F604 bearings and all fasteners, as STEP files, DXF flat patterns and a 13-sheet drawing set. Changes from the concept: PTFE slide ring instead of the ring bearing, F604ZZ (4 mm bore) bearings with 4 mm shoulder screws, standard standoff lengths. CAD checks: no interferences, shoulder margin 3.1×, centre of mass inside the base. Next: Fusion joints and motion study, stress study, verification table.
 - **2026-11-18:** Python 3.15 environment working; first push to GitHub. Spec frozen: 140/140 mm links, 200 g payload, 3× servo margin, FEA safety factor 3, 3 mm 5052 aluminium, end plate. Servos: DS3235 at the shoulder, DS3218MG at the base and elbow. Dropped costing to focus on CAD, simulation and Python.
 - **2026-11-16:** Repo set up with folder layout, spec and verification templates, and the Week 1 starter script.

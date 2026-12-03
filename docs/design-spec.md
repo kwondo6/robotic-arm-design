@@ -6,7 +6,7 @@ Fill in the values this week, then freeze them. After that, change a requirement
 
 ## Purpose
 
-A 3-joint desktop arm that can pick up and place a 100 g object within about 250 mm of its base. It should be designed so that it could be made from laser-cut plate and bought parts.
+A 3-joint desktop arm that can pick up and place a 200 g object within about 250 mm of its base. It should be designed so that it could be made from laser-cut plate and bought parts.
 
 ## Requirements
 
